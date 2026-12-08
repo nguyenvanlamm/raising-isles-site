@@ -1,0 +1,18 @@
+{
+ "title": "Raising Isles: fold tracing film into islands",
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "description": "A calm folding puzzle for iPhone. Stack translucent film on a light table until its shadow matches the survey sketch and an island rises. No ads, no account.",
+  "theme-color": "#E6F1EC",
+  "og:site_name": "Raising Isles",
+  "og:title": "Raising Isles: fold tracing film into islands",
+  "og:description": "A calm folding puzzle for iPhone. Stack translucent film on a light table until its shadow matches the survey sketch and an island rises.",
+  "og:type": "website",
+  "og:url": "https://nguyenvanlamm.github.io/raising-isles-site/",
+  "og:locale": "en_US"
+ },
+ "canonical": "https://nguyenvanlamm.github.io/raising-isles-site/",
+ "jsonld": [
+  "{\n \"@context\": \"https://schema.org\",\n \"@type\": \"VideoGame\",\n \"@id\": \"https://nguyenvanlamm.github.io/raising-isles-site/#game\",\n \"name\": \"Raising Isles\",\n \"url\": \"https://nguyenvanlamm.github.io/raising-isles-site/\",\n \"description\": \"A calm folding puzzle for iPhone: stack translucent tracing film on a light table until its shadow matches the survey sketch and an island rises.\",\n \"genre\": \"Puzzle\",\n \"gamePlatform\": \"iPhone\",\n \"operatingSystem\": \"iOS\",\n \"inLanguage\": \"en\",\n \"isAccessibleForFree\": true\n}"
+ ]
+}
