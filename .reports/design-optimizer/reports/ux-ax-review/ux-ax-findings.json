@@ -1,0 +1,330 @@
+{
+ "schema_version": 1,
+ "scope": {
+  "target": "https://nguyenvanlamm.github.io/raising-isles-site/ (repo worktree at 968a4d3)",
+  "mode": "evidence-only",
+  "audience": "iPhone players of calm puzzle games; App Store reviewers checking privacy/support",
+  "primary_goal": "Understand the game and know it is coming soon; find privacy and support",
+  "sampled_surfaces": [
+   "index.html",
+   "privacy.html",
+   "support.html"
+  ],
+  "limitations": [
+   "Lab render only; no device, VoiceOver or field metrics"
+  ],
+  "orchestrated_by": "design-optimizer"
+ },
+ "evidence": [
+  {
+   "id": "E1",
+   "source": "evidence/screenshots/index-desktop-fold.webp, index-mobile-fold.webp",
+   "method": "Playwright Chromium render of commit 968a4d3 (file://) at 1280x800 and 390x844",
+   "observation": "Hero shows an abstract three-layer hill SVG and a raised carmine 'Coming soon to the App Store' button; at 390 px the art starts below the fold",
+   "limitations": "Lab render, not a real iPhone; no VoiceOver"
+  },
+  {
+   "id": "E2",
+   "source": "index.html <style> :root",
+   "method": "source inspection",
+   "observation": "Palette #A3213A/#E2D3B6/#C2A57D/#7A5D3F and fonts Iowan/Palatino/Georgia + system-ui differ from the brand kit (Water #EAF7F2, Shore #BFCAB6, Hill #969371, Peak #64533D, carmine #B0263B, ink #2A2019; EB Garamond, Cormorant SC); the logo mark is unused",
+   "limitations": ""
+  },
+  {
+   "id": "E3",
+   "source": "index.html .hero a.cta[href='#get'], #get span.cta[role=note]",
+   "method": "source inspection",
+   "observation": "Two non-actions are styled as buttons; the hero one is a link that only scrolls to #get",
+   "limitations": ""
+  },
+  {
+   "id": "E4",
+   "source": "evidence/screenshots/privacy-desktop-fold.webp, support-desktop-fold.webp; privacy.html, support.html <style>",
+   "method": "render + source",
+   "observation": "Sub-pages use a different, plainer layout: no nav, system sans body, no logo",
+   "limitations": ""
+  },
+  {
+   "id": "E5",
+   "source": "scratchpad contrast.py on index.html colours",
+   "method": "WCAG 2.x relative-luminance calculation",
+   "observation": "Lowest text pair measured 5.59:1 (#FBF5EC on #7A5D3F); body muted 6.54:1; all >= 4.5:1",
+   "limitations": "Gradient backgrounds measured at their darkest stop"
+  },
+  {
+   "id": "E6",
+   "source": "index.html body",
+   "method": "source inspection",
+   "observation": "No <main> landmark and no skip link; headings h1 > h2 > h3 in order; focus-visible outline defined",
+   "limitations": "No screen-reader run"
+  },
+  {
+   "id": "E7",
+   "source": "git ls-files sizes at 968a4d3",
+   "method": "file size listing",
+   "observation": "index.html 17 KB, no images or web fonts loaded; og-image.jpg only used by social cards",
+   "limitations": "No field Core Web Vitals (site has no analytics by design)"
+  },
+  {
+   "id": "E8",
+   "source": "index.html JSON-LD; llms.txt; reports/website-agent-readiness scan.json (reused, 2026-12-08T07:08Z)",
+   "method": "JSON parse + read",
+   "observation": "WebSite + VideoGame/MobileApplication + FAQPage JSON-LD parse and match visible FAQ; llms.txt present with page links",
+   "limitations": "Not yet deployed at scan time"
+  }
+ ],
+ "coverage": [
+  {
+   "aspect": "clarity",
+   "status": "not-tested",
+   "rationale": "skipped \u2014 owned by dont-make-me-think",
+   "evidence_ids": [],
+   "finding_ids": []
+  },
+  {
+   "aspect": "brand",
+   "status": "issues",
+   "rationale": "Off-brand palette, fonts and missing logo; sub-pages diverge",
+   "evidence_ids": [
+    "E2",
+    "E4"
+   ],
+   "finding_ids": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "aspect": "responsive",
+   "status": "issues",
+   "rationale": "Hero art below the fold at 390 px",
+   "evidence_ids": [
+    "E1"
+   ],
+   "finding_ids": [
+    "F4"
+   ]
+  },
+  {
+   "aspect": "accessibility",
+   "status": "issues",
+   "rationale": "Contrast passes; missing main landmark/skip link",
+   "evidence_ids": [
+    "E5",
+    "E6"
+   ],
+   "finding_ids": [
+    "F5"
+   ]
+  },
+  {
+   "aspect": "performance",
+   "status": "pass",
+   "rationale": "Tiny static pages, no render-blocking third parties",
+   "evidence_ids": [
+    "E7"
+   ],
+   "finding_ids": []
+  },
+  {
+   "aspect": "conversion",
+   "status": "issues",
+   "rationale": "Fake download button; no product screenshot",
+   "evidence_ids": [
+    "E1",
+    "E3"
+   ],
+   "finding_ids": [
+    "F3"
+   ]
+  },
+  {
+   "aspect": "robots-sitemap",
+   "status": "not-tested",
+   "rationale": "skipped \u2014 owned by website-agent-readiness",
+   "evidence_ids": [],
+   "finding_ids": []
+  },
+  {
+   "aspect": "structured-data",
+   "status": "pass",
+   "rationale": "JSON-LD parses and matches visible content",
+   "evidence_ids": [
+    "E8"
+   ],
+   "finding_ids": []
+  },
+  {
+   "aspect": "markdown-pages",
+   "status": "not-tested",
+   "rationale": "skipped \u2014 owned by website-agent-readiness",
+   "evidence_ids": [],
+   "finding_ids": []
+  },
+  {
+   "aspect": "llms-txt",
+   "status": "pass",
+   "rationale": "llms.txt present with facts and page links",
+   "evidence_ids": [
+    "E8"
+   ],
+   "finding_ids": []
+  },
+  {
+   "aspect": "crawler-access",
+   "status": "not-tested",
+   "rationale": "skipped \u2014 owned by website-agent-readiness",
+   "evidence_ids": [],
+   "finding_ids": []
+  },
+  {
+   "aspect": "ai-actions",
+   "status": "not-applicable",
+   "rationale": "Three-page static marketing site; llms.txt covers machine reading, no copy/share-to-AI action needed",
+   "evidence_ids": [],
+   "finding_ids": []
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "aspect": "brand",
+   "kind": "observed",
+   "severity": "high",
+   "confidence": "high",
+   "title": "Site palette, type and logo do not follow the brand kit",
+   "evidence_ids": [
+    "E2"
+   ],
+   "recommendation": "Use the brand tokens (Water/Shore/Hill/Peak/carmine/ink), self-hosted EB Garamond + Cormorant SC (OFL) and the logo mark"
+  },
+  {
+   "id": "F2",
+   "aspect": "brand",
+   "kind": "observed",
+   "severity": "medium",
+   "confidence": "high",
+   "title": "Privacy and support pages look like a different site",
+   "evidence_ids": [
+    "E4"
+   ],
+   "recommendation": "Share one stylesheet, header with logo and nav, and footer across all three pages"
+  },
+  {
+   "id": "F3",
+   "aspect": "conversion",
+   "kind": "observed",
+   "severity": "high",
+   "confidence": "high",
+   "title": "Fake download button and no real product image",
+   "evidence_ids": [
+    "E1",
+    "E3"
+   ],
+   "related_aspects": [
+    "brand"
+   ],
+   "recommendation": "Replace both fake buttons with a plain 'Coming soon to the App Store' status line; show the real game screenshots (local webp) in the hero and sections"
+  },
+  {
+   "id": "F4",
+   "aspect": "responsive",
+   "kind": "observed",
+   "severity": "medium",
+   "confidence": "high",
+   "title": "Hero image falls below the fold on phones",
+   "evidence_ids": [
+    "E1"
+   ],
+   "recommendation": "Shorter lede and a compact phone frame placed right after the headline under 780 px"
+  },
+  {
+   "id": "F5",
+   "aspect": "accessibility",
+   "kind": "observed",
+   "severity": "low",
+   "confidence": "high",
+   "title": "No main landmark or skip link",
+   "evidence_ids": [
+    "E6"
+   ],
+   "recommendation": "Wrap content in <main id=main> and add a visible-on-focus skip link (WCAG 2.4.1, 1.3.1)"
+  }
+ ],
+ "plan": [
+  {
+   "id": "T1",
+   "phase": 1,
+   "priority": "P1",
+   "finding_ids": [
+    "F1",
+    "F2"
+   ],
+   "title": "Apply brand tokens, self-hosted fonts and shared layout to all pages",
+   "owner": "design/frontend",
+   "effort": "M",
+   "dependencies": [],
+   "expected_impact": "Site reads as the same product as the app icon and screenshots",
+   "acceptance_checks": [
+    "All text colour pairs >= 4.5:1 measured",
+    "Fonts load from ./fonts/*.woff2 only (no third-party requests)",
+    "privacy.html and support.html share header, type and footer with index.html"
+   ]
+  },
+  {
+   "id": "T2",
+   "phase": 1,
+   "priority": "P1",
+   "finding_ids": [
+    "F3"
+   ],
+   "title": "Real screenshots in hero; status line instead of fake button",
+   "owner": "design/frontend",
+   "effort": "S",
+   "dependencies": [
+    "T1"
+   ],
+   "expected_impact": "Visitors see the actual game and are not misled by a non-working button",
+   "acceptance_checks": [
+    "Hero shows img/game*.webp served locally",
+    "No element styled as a button says Coming soon; the status is plain text and not a link"
+   ]
+  },
+  {
+   "id": "T3",
+   "phase": 1,
+   "priority": "P2",
+   "finding_ids": [
+    "F4"
+   ],
+   "title": "Mobile hero order and size",
+   "owner": "frontend",
+   "effort": "S",
+   "dependencies": [
+    "T2"
+   ],
+   "expected_impact": "Phone visitors see the game in the first screen",
+   "acceptance_checks": [
+    "At 390x844 the phone frame starts above y=844 and there is no horizontal scroll"
+   ]
+  },
+  {
+   "id": "T4",
+   "phase": 1,
+   "priority": "P3",
+   "finding_ids": [
+    "F5"
+   ],
+   "title": "Main landmark and skip link",
+   "owner": "frontend",
+   "effort": "XS",
+   "dependencies": [
+    "T1"
+   ],
+   "expected_impact": "Keyboard and screen-reader users can jump to content",
+   "acceptance_checks": [
+    "Each page has exactly one <main> and a skip link that becomes visible on focus"
+   ]
+  }
+ ]
+}
