@@ -1,0 +1,28 @@
+{
+ "title": "Raising Isles: fold tracing film into islands",
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1",
+  "description": "Fold tracing film on a light table until it matches the survey sketch and an island rises. A calm iPhone puzzle, 144 isles, no ads. Coming soon.",
+  "theme-color": "#EAF7F2",
+  "og:site_name": "Raising Isles",
+  "og:title": "Raising Isles: fold tracing film into islands",
+  "og:description": "Every layer of film you stack reads one tone higher: Water, Shore, Hill, Peak. Fold until the light table matches the survey sketch. 144 isles. Coming soon to the App Store.",
+  "og:type": "website",
+  "og:url": "https://nguyenvanlamm.github.io/raising-isles-site/",
+  "og:locale": "en_US",
+  "og:image": "https://nguyenvanlamm.github.io/raising-isles-site/og-image.jpg",
+  "og:image:type": "image/jpeg",
+  "og:image:width": "1200",
+  "og:image:height": "630",
+  "og:image:alt": "Raising Isles: the light table with folded tracing film in Shore, Hill and Peak tones beside the sea chart, coming soon to the App Store",
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Raising Isles: fold tracing film into islands",
+  "twitter:description": "Every layer of film you stack reads one tone higher: Water, Shore, Hill, Peak. Fold until the light table matches the survey sketch. Coming soon to the App Store.",
+  "twitter:image": "https://nguyenvanlamm.github.io/raising-isles-site/og-image.jpg",
+  "twitter:image:alt": "Raising Isles: the light table with folded tracing film beside the sea chart"
+ },
+ "canonical": "https://nguyenvanlamm.github.io/raising-isles-site/",
+ "jsonld": [
+  "{\n \"@context\": \"https://schema.org\",\n \"@graph\": [\n  {\n   \"@type\": \"WebSite\",\n   \"@id\": \"https://nguyenvanlamm.github.io/raising-isles-site/#website\",\n   \"url\": \"https://nguyenvanlamm.github.io/raising-isles-site/\",\n   \"name\": \"Raising Isles\",\n   \"inLanguage\": \"en\"\n  },\n  {\n   \"@type\": [\"VideoGame\", \"MobileApplication\"],\n   \"@id\": \"https://nguyenvanlamm.github.io/raising-isles-site/#game\",\n   \"name\": \"Raising Isles\",\n   \"url\": \"https://nguyenvanlamm.github.io/raising-isles-site/\",\n   \"image\": \"https://nguyenvanlamm.github.io/raising-isles-site/og-image.jpg\",\n   \"description\": \"A calm fold-the-map puzzle for iPhone. Fold sheets of tracing film over a light table: each cell's tone comes from how many layers are stacked on it (Water 0, Shore 1, Hill 2, Peak 3 or more). Fold until the lit table matches the survey sketch and the island is charted on your sea chart. 24 Surveys of 6 Leaves, 144 isles. Free with optional purchases, no ads, no tracking, plays offline. Coming soon to the App Store.\",\n   \"genre\": [\"Puzzle\", \"Casual\"],\n   \"gamePlatform\": \"iPhone\",\n   \"operatingSystem\": \"iOS\",\n   \"applicationCategory\": \"GameApplication\",\n   \"playMode\": \"SinglePlayer\",\n   \"numberOfPlayers\": {\"@type\": \"QuantitativeValue\", \"value\": 1},\n   \"inLanguage\": \"en\",\n   \"isAccessibleForFree\": true,\n   \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"},\n   \"privacyPolicy\": \"https://nguyenvanlamm.github.io/raising-isles-site/privacy.html\",\n   \"isPartOf\": {\"@id\": \"https://nguyenvanlamm.github.io/raising-isles-site/#website\"}\n  },\n  {\n   \"@type\": \"FAQPage\",\n   \"@id\": \"https://nguyenvanlamm.github.io/raising-isles-site/#faq\",\n   \"mainEntity\": [\n    {\"@type\": \"Question\", \"name\": \"When can I play?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Raising Isles is coming soon to the App Store for iPhone. This page will link to it once it is out.\"}},\n    {\"@type\": \"Question\", \"name\": \"Is Raising Isles free?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"It is free, with optional in-app purchases. The first 8 Surveys (48 Leaves) are free.\"}},\n    {\"@type\": \"Question\", \"name\": \"Are there ads?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. There are no ads, no ad networks and no rewarded videos.\"}},\n    {\"@type\": \"Question\", \"name\": \"Do I need an account or an internet connection?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The game runs offline and keeps your progress on your device.\"}},\n    {\"@type\": \"Question\", \"name\": \"What happens if I get stuck?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Unfold your last fold for free, use the Compass to see your next fold, Laminate a worn sheet for two more folds, or Retrace for a fresh copy.\"}},\n    {\"@type\": \"Question\", \"name\": \"Who do I write to?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Write to lamnv260398@gmail.com, or see the support page.\"}}\n   ]\n  }\n ]\n}"
+ ]
+}

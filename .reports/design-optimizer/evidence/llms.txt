@@ -1,0 +1,24 @@
+# Raising Isles
+
+> Raising Isles is a calm fold-the-map puzzle for iPhone, coming soon to the App Store. You fold sheets of tracing film over a light table; each cell's tone comes from how many layers are stacked on it, and you fold until the lit table matches the survey sketch and the island is charted on your sea chart. Free, with optional purchases; no ads, no tracking, no account, no network.
+
+Key facts:
+
+- Platform: iPhone (iOS), portrait, one finger. Not released yet: coming soon to the App Store; there is no store link yet. English only.
+- Core rule: the film is blank and the picture is its thickness. Water is 0 layers, Shore 1, Hill 2, Peak 3 or more. A fold carries every layer already stacked on its side, so the order of folds decides where the high ground lands.
+- Controls: tap a crease's tab (or drag it across the crease) to fold. Hold the survey sketch to lay it on the glass and compare. Unfold is free, but the fold stays spent.
+- Content: 24 Surveys of 6 Leaves each, 144 isles in all. A Leaf takes about 10 to 60 seconds. The first 8 Surveys (48 Leaves) are free.
+- Fold budget: each Leaf has a set number of folds. Run out and the sheet is Worn through; Retrace gives a fresh copy at once, for free. Islands charted on the first try are Inked; the rest stay in Pencil.
+- Help: the Compass shows your next fold; Laminate adds two folds to a worn sheet. No lives, no energy, no timers.
+- Price: free, with optional in-app purchases (The Outer Surveys, Spare Compasses, Compass Case).
+- Privacy: no data collected. No ads, no analytics, no tracking, no account, no network connection. Progress, settings and purchases stay on the device.
+
+## Pages
+
+- [Raising Isles home](https://nguyenvanlamm.github.io/raising-isles-site/): what the game is, how the light table works, how to play, and FAQ
+- [Support](https://nguyenvanlamm.github.io/raising-isles-site/support.html): contact, how to play, purchases and restoring, progress
+- [Privacy Policy](https://nguyenvanlamm.github.io/raising-isles-site/privacy.html): what the game stores on the device and what it never collects
+
+## Contact
+
+- [Email](mailto:lamnv260398@gmail.com): support and questions

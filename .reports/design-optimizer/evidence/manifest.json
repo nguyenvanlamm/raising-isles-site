@@ -1,0 +1,49 @@
+{
+ "url": "https://nguyenvanlamm.github.io/raising-isles-site/",
+ "target_type": "repo (worktree at 968a4d3) + reused live scan",
+ "captured_at": "2026-12-08T07:25:00Z",
+ "files": {
+  "page.html": {
+   "status": "repo copy",
+   "reason": "live site predates the S9 SEO commit; repo is the source of truth"
+  },
+  "head.json": {
+   "status": "derived"
+  },
+  "screenshots/": {
+   "status": "captured",
+   "reason": "Playwright Chromium (browse skill not installed), file:// at 1280x800 and 390x844"
+  },
+  "robots.txt": {
+   "status": "repo copy"
+  },
+  "sitemap.xml": {
+   "status": "repo copy"
+  },
+  "llms.txt": {
+   "status": "repo copy"
+  },
+  "agent-readiness/scan.json": {
+   "status": "reused",
+   "reason": "search-optimizer scan of the same URL, scannedAt 2026-12-08T07:08:36Z (<24h); no second send"
+  }
+ },
+ "scan_case": "A",
+ "owners": {
+  "clarity": "dont-make-me-think",
+  "brand": "ux-ax-review",
+  "responsive": "ux-ax-review",
+  "accessibility": "ux-ax-review",
+  "performance": "ux-ax-review",
+  "conversion": "ux-ax-review",
+  "robots-sitemap": "website-agent-readiness",
+  "markdown-pages": "website-agent-readiness",
+  "crawler-access": "website-agent-readiness",
+  "structured-data": "ux-ax-review",
+  "llms-txt": "ux-ax-review",
+  "ai-actions": "ux-ax-review",
+  "agent-readiness-scan": "website-agent-readiness",
+  "virality": "viral-product-evaluator",
+  "meta-tags": "viral-product-evaluator"
+ }
+}
